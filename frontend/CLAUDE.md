@@ -23,7 +23,7 @@
 - **构建与包管理**: Vite + npm。
 - **本地命令清单**:
   - 安装依赖: `npm install`
-  - 本地启动联调: `npm run dev` (默认运行在 http://localhost:5173)
+  - 本地启动联调: `npm run dev` (默认运行在 http://localhost:xxxx)
   - 生产构建自测: `npm run build` (🚨 熔断红线：若 build 报错且 2 次无法修复，立即向人类求助，严禁带病交接！)
 
 ## 2. 战术底座与流水线 (Skill & SOP)
@@ -50,10 +50,7 @@
 
 ## 4. 专属业务词汇表 (Domain Dictionary)
 在生成变量名、TS Interface、注释或理解需求时，必须严格使用以下统一术语：
-- **Business Unit (业务单位)**: 对应变量 `businessUnit`，常用于硬过滤约束。
-- **Knowledge Domain (知识领域)**: 对应变量 `knowledgeDomain`，决定页面展示哪些维度表单。
-- **Dimension (动态维度)**: 如性别、地区等，用于计算召回加成分。
-- **Recall Scores (召回得分)**: 包含 `hybrid_retrieval`(混合分), `rerank_score`(精排分), `dimension_boost`(维度加成分)。
+
 
 ## 5. 跨端接力与物理休眠协议 (Handoff & Suspend)
 

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv index.html admin.html)",
+      "Bash(mv chat.html index.html)",
+      "Bash(npm run:*)",
+      "Bash(powershell -Command \"Compress-Archive -Path dist/* -DestinationPath frontend-dist.zip -Force\")"
+    ]
+  }
+}
